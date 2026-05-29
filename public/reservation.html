@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reservation — Golden Spoon</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body class="bg-stone-950 text-stone-100">
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-stone-950/90 backdrop-blur">
+    <div class="mx-auto max-w-6xl px-4 py-4 flex items-center justify-between">
+      <a href="/" class="text-2xl font-bold text-amber-300">Golden Spoon</a>
+      <nav class="hidden md:flex gap-6 text-sm text-stone-200">
+        <a href="/about.html" class="hover:text-amber-300">About</a>
+        <a href="/menu.html" class="hover:text-amber-300">Menu</a>
+        <a href="/reservation.html" class="hover:text-amber-300">Reserve</a>
+        <a href="/order.html" class="hover:text-amber-300">Order</a>
+        <a href="/gallery.html" class="hover:text-amber-300">Gallery</a>
+        <a href="/reviews.html" class="hover:text-amber-300">Reviews</a>
+        <a href="/contact.html" class="hover:text-amber-300">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="mx-auto max-w-5xl px-4 py-12 grid gap-8 md:grid-cols-2">
+    <div>
+      <p class="text-sm uppercase tracking-[0.2em] text-amber-200">Reserve a table</p>
+      <h1 class="mt-2 text-4xl font-bold">Secure your table</h1>
+      <p class="mt-4 text-stone-300">Tell us when you’d like to dine, how many guests, and any special notes. We’ll confirm your reservation promptly.</p>
+      <div class="mt-6 rounded-3xl border border-white/10 bg-white/5 p-6">
+        <p class="text-2xl font-bold text-amber-300">Open daily</p>
+        <p class="mt-2 text-stone-300">11:00 AM – 10:00 PM</p>
+        <p class="mt-1 text-stone-300">Private events and chef's table service available.</p>
+      </div>
+    </div>
+
+    <form id="reservation-form" class="rounded-3xl border border-white/10 bg-white/5 p-6 space-y-4">
+      <div><label class="mb-2 block text-sm">Full name</label><input name="name" required class="w-full rounded-xl border border-white/10 bg-stone-950 px-4 py-3" /></div>
+      <div><label class="mb-2 block text-sm">Email address</label><input type="email" name="email" required class="w-full rounded-xl border border-white/10 bg-stone-950 px-4 py-3" /></div>
+      <div class="grid md:grid-cols-2 gap-4">
+        <div><label class="mb-2 block text-sm">Date</label><input type="date" name="reservation_date" required class="w-full rounded-xl border border-white/10 bg-stone-950 px-4 py-3" /></div>
+        <div><label class="mb-2 block text-sm">Time</label><input type="time" name="reservation_time" required class="w-full rounded-xl border border-white/10 bg-stone-950 px-4 py-3" /></div>
+      </div>
+      <div><label class="mb-2 block text-sm">Guests</label><input type="number" name="guests" min="1" value="2" class="w-full rounded-xl border border-white/10 bg-stone-950 px-4 py-3" /></div>
+      <div><label class="mb-2 block text-sm">Notes</label><textarea name="notes" rows="4" class="w-full rounded-xl border border-white/10 bg-stone-950 px-4 py-3"></textarea></div>
+      <button class="w-full rounded-xl bg-amber-400 px-4 py-3 font-bold text-stone-950">Submit reservation</button>
+    </form>
+  </section>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

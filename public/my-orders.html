@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Orders — Golden Spoon</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body class="bg-stone-950 text-stone-100">
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-stone-950/90 backdrop-blur">
+    <div class="mx-auto max-w-6xl px-4 py-4 flex items-center justify-between">
+      <a href="/" class="text-2xl font-bold text-amber-300">Golden Spoon</a>
+      <nav class="hidden md:flex gap-6 text-sm text-stone-200">
+        <a href="/about.html" class="hover:text-amber-300">About</a>
+        <a href="/menu.html" class="hover:text-amber-300">Menu</a>
+        <a href="/reservation.html" class="hover:text-amber-300">Reserve</a>
+        <a href="/order.html" class="hover:text-amber-300">Order</a>
+        <a href="/my-orders.html" class="hover:text-amber-300">My Orders</a>
+        <a href="/gallery.html" class="hover:text-amber-300">Gallery</a>
+        <a href="/reviews.html" class="hover:text-amber-300">Reviews</a>
+        <a href="/contact.html" class="hover:text-amber-300">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-4 py-10">
+    <section class="rounded-3xl border border-white/10 bg-white/5 p-6 md:p-8">
+      <div class="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
+        <div class="max-w-2xl">
+          <p class="text-sm uppercase tracking-[0.2em] text-amber-200">Customer account</p>
+          <h1 class="mt-3 text-4xl font-bold">My orders</h1>
+          <p class="mt-3 text-stone-300">Track every order, review the items, and pick up where you left off with one streamlined history view.</p>
+        </div>
+        <div class="rounded-2xl border border-amber-300/20 bg-amber-300/10 px-4 py-3 text-sm text-amber-50">
+          <p class="font-semibold">Signed in as <span id="customer-name">Guest</span></p>
+          <p class="mt-1 text-amber-100/90" id="customer-email">guest@example.com</p>
+        </div>
+      </div>
+
+      <div class="mt-6 grid gap-4 md:grid-cols-3">
+        <div class="rounded-2xl border border-white/10 bg-stone-950/90 p-4">
+          <p class="text-sm text-stone-300">Total orders</p>
+          <p class="mt-2 text-3xl font-bold text-amber-300" id="stat-total-orders">0</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-stone-950/90 p-4">
+          <p class="text-sm text-stone-300">Total spent</p>
+          <p class="mt-2 text-3xl font-bold text-amber-300" id="stat-total-spent">$0.00</p>
+        </div>
+        <div class="rounded-2xl border border-white/10 bg-stone-950/90 p-4">
+          <p class="text-sm text-stone-300">Most recent</p>
+          <p class="mt-2 text-3xl font-bold text-amber-300" id="stat-most-recent">—</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="mt-8 grid gap-6 lg:grid-cols-[1.2fr_0.8fr]">
+      <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+        <div class="flex items-center justify-between">
+          <div>
+            <p class="text-sm uppercase tracking-[0.2em] text-amber-200">Recent activity</p>
+            <h2 class="mt-1 text-2xl font-bold">Order history</h2>
+          </div>
+          <a href="/order.html" class="rounded-full bg-amber-400 px-4 py-2 text-xs font-bold text-stone-950">Order again</a>
+        </div>
+        <div id="order-history-list" class="mt-4 space-y-3"></div>
+      </div>
+
+      <aside class="rounded-3xl border border-white/10 bg-white/5 p-6">
+        <p class="text-sm uppercase tracking-[0.2em] text-amber-200">How it works</p>
+        <h2 class="mt-1 text-2xl font-bold">Why this page matters</h2>
+        <ul class="mt-4 space-y-3 text-sm text-stone-300">
+          <li class="rounded-2xl border border-white/10 bg-stone-950/90 p-3">Every saved order shows the full item list and payment total for quick reference.</li>
+          <li class="rounded-2xl border border-white/10 bg-stone-950/90 p-3">Order history stays connected to your signed-in account so repeat orders are easy.</li>
+          <li class="rounded-2xl border border-white/10 bg-stone-950/90 p-3">A quick summary encourages reordering and keeps the experience friction-free.</li>
+        </ul>
+        <div class="mt-6 rounded-2xl border border-dashed border-amber-300/30 bg-amber-300/5 p-4">
+          <p class="text-sm font-semibold text-amber-200">Need help?</p>
+          <p class="mt-2 text-sm text-stone-300">Visit the order area to build a fresh meal or sign in again if your session expired.</p>
+          <div class="mt-4 flex gap-2">
+            <a href="/order.html" class="rounded-full bg-amber-400 px-4 py-2 text-xs font-bold text-stone-950">Go to ordering</a>
+            <a href="/login.html" class="rounded-full border border-white/20 px-4 py-2 text-xs font-bold text-white">Sign in</a>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="/js/my-orders.js"></script>
+</body>
+</html>

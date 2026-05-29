@@ -1,0 +1,7 @@
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+#menu-grid .menu-card img, #order-menu .order-card img {
+  aspect-ratio: 4 / 3;
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu — Golden Spoon</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body class="bg-stone-950 text-stone-100">
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-stone-950/90 backdrop-blur">
+    <div class="mx-auto max-w-6xl px-4 py-4 flex items-center justify-between">
+      <a href="/" class="text-2xl font-bold text-amber-300">Golden Spoon</a>
+      <nav class="hidden md:flex gap-6 text-sm text-stone-200">
+        <a href="/about.html" class="hover:text-amber-300">About</a>
+        <a href="/menu.html" class="hover:text-amber-300">Menu</a>
+        <a href="/reservation.html" class="hover:text-amber-300">Reserve</a>
+        <a href="/order.html" class="hover:text-amber-300">Order</a>
+        <a href="/gallery.html" class="hover:text-amber-300">Gallery</a>
+        <a href="/reviews.html" class="hover:text-amber-300">Reviews</a>
+        <a href="/contact.html" class="hover:text-amber-300">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="mx-auto max-w-6xl px-4 py-12">
+    <div class="flex items-center justify-between gap-4">
+      <div>
+        <p class="text-sm uppercase tracking-[0.2em] text-amber-200">Seasonal menu</p>
+        <h1 class="mt-2 text-4xl font-bold">Browse curated dishes</h1>
+      </div>
+      <div class="rounded-full bg-white/5 px-4 py-2 text-sm border border-white/10">Search, filter, and order online</div>
+    </div>
+    <div class="mt-6 flex flex-wrap gap-3">
+      <button data-category="" class="rounded-full bg-amber-400 px-4 py-2 text-sm font-semibold text-stone-950">All</button>
+      <button data-category="1" class="rounded-full border border-white/10 px-4 py-2 text-sm">Starters</button>
+      <button data-category="2" class="rounded-full border border-white/10 px-4 py-2 text-sm">Mains</button>
+      <button data-category="3" class="rounded-full border border-white/10 px-4 py-2 text-sm">Desserts</button>
+      <button data-category="4" class="rounded-full border border-white/10 px-4 py-2 text-sm">Drinks</button>
+    </div>
+    <div class="mt-6 flex gap-3">
+      <input id="menu-search" type="text" placeholder="Search menu items" class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm outline-none" />
+    </div>
+    <div id="menu-grid" class="mt-6 grid gap-5 md:grid-cols-3"></div>
+  </section>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

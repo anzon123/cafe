@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Order — Golden Spoon</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body class="bg-stone-950 text-stone-100">
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-stone-950/90 backdrop-blur">
+    <div class="mx-auto max-w-6xl px-4 py-4 flex items-center justify-between">
+      <a href="/" class="text-2xl font-bold text-amber-300">Golden Spoon</a>
+      <nav class="hidden md:flex gap-6 text-sm text-stone-200">
+        <a href="/about.html" class="hover:text-amber-300">About</a>
+        <a href="/menu.html" class="hover:text-amber-300">Menu</a>
+        <a href="/reservation.html" class="hover:text-amber-300">Reserve</a>
+        <a href="/order.html" class="hover:text-amber-300">Order</a>
+        <a href="/gallery.html" class="hover:text-amber-300">Gallery</a>
+        <a href="/reviews.html" class="hover:text-amber-300">Reviews</a>
+        <a href="/contact.html" class="hover:text-amber-300">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="mx-auto max-w-6xl px-4 py-12">
+    <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+      <div>
+        <p class="text-sm uppercase tracking-[0.2em] text-amber-200">Online ordering</p>
+        <h1 class="mt-2 text-4xl font-bold">Build your meal</h1>
+      </div>
+      <div class="flex items-center gap-2">
+        <div class="rounded-full bg-white/5 px-4 py-2 text-sm border border-white/10">Secure checkout with payment simulation</div>
+        <a href="/my-orders.html" class="rounded-full bg-amber-400 px-4 py-2 text-sm font-bold text-stone-950">View my orders</a>
+      </div>
+    </div>
+
+    <div class="mt-6 grid gap-8 lg:grid-cols-[1.6fr_0.8fr]">
+      <div class="space-y-6">
+        <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+          <div id="order-menu" class="grid gap-4 md:grid-cols-2"></div>
+        </div>
+
+        <section class="rounded-3xl border border-white/10 bg-white/5 p-6">
+          <div class="flex items-center justify-between">
+            <div>
+              <p class="text-sm uppercase tracking-[0.2em] text-amber-200">Order history</p>
+              <h2 class="mt-1 text-2xl font-bold">Your recent orders</h2>
+            </div>
+          </div>
+          <p class="mt-2 text-sm text-stone-300">Past orders appear here after you sign in and place an order.</p>
+          <div id="customer-order-history" class="mt-4 space-y-3"></div>
+        </section>
+      </div>
+
+      <aside class="rounded-3xl border border-white/10 bg-white/5 p-6">
+        <h2 class="text-xl font-bold">Your cart</h2>
+        <div id="cart-items" class="mt-4 space-y-3"></div>
+        <div class="mt-6 border-t border-white/10 pt-4">
+          <div class="flex justify-between text-sm text-stone-300"><span>Subtotal</span><span id="cart-subtotal">$0.00</span></div>
+          <div class="flex justify-between text-sm text-stone-300 mt-2"><span>Service</span><span>$0.00</span></div>
+          <div class="flex justify-between text-lg font-bold mt-4"><span>Total</span><span id="cart-total">$0.00</span></div>
+        </div>
+        <div class="mt-6 space-y-3">
+          <input id="order-name" placeholder="Name" class="w-full rounded-xl bg-stone-950 border border-white/10 px-4 py-3" />
+          <input id="order-email" placeholder="Email" class="w-full rounded-xl bg-stone-950 border border-white/10 px-4 py-3" />
+          <select id="order-payment" class="w-full rounded-xl bg-stone-950 border border-white/10 px-4 py-3">
+            <option value="card">Credit Card</option>
+            <option value="cash">Cash on Delivery</option>
+            <option value="wallet">Digital Wallet</option>
+          </select>
+          <button id="checkout-button" class="w-full rounded-xl bg-amber-400 px-4 py-3 font-bold text-stone-950">Place order</button>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

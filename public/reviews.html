@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reviews — Golden Spoon</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body class="bg-stone-950 text-stone-100">
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-stone-950/90 backdrop-blur">
+    <div class="mx-auto max-w-6xl px-4 py-4 flex items-center justify-between">
+      <a href="/" class="text-2xl font-bold text-amber-300">Golden Spoon</a>
+      <nav class="hidden md:flex gap-6 text-sm text-stone-200">
+        <a href="/about.html" class="hover:text-amber-300">About</a>
+        <a href="/menu.html" class="hover:text-amber-300">Menu</a>
+        <a href="/reservation.html" class="hover:text-amber-300">Reserve</a>
+        <a href="/order.html" class="hover:text-amber-300">Order</a>
+        <a href="/gallery.html" class="hover:text-amber-300">Gallery</a>
+        <a href="/reviews.html" class="hover:text-amber-300">Reviews</a>
+        <a href="/contact.html" class="hover:text-amber-300">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="mx-auto max-w-6xl px-4 py-12">
+    <p class="text-sm uppercase tracking-[0.2em] text-amber-200">Customer reviews</p>
+    <h1 class="mt-2 text-4xl font-bold">Loved by diners</h1>
+
+    <div class="mt-6 grid gap-4 md:grid-cols-2">
+      <form id="review-form" class="rounded-3xl border border-white/10 bg-white/5 p-6 space-y-4">
+        <h2 class="text-xl font-bold">Leave a review</h2>
+        <input name="name" placeholder="Your name" class="w-full rounded-xl bg-stone-950 border border-white/10 px-4 py-3" />
+        <select name="rating" class="w-full rounded-xl bg-stone-950 border border-white/10 px-4 py-3">
+          <option value="5">5 stars</option>
+          <option value="4">4 stars</option>
+          <option value="3">3 stars</option>
+          <option value="2">2 stars</option>
+          <option value="1">1 star</option>
+        </select>
+        <textarea name="comment" rows="5" placeholder="Share your experience" class="w-full rounded-xl bg-stone-950 border border-white/10 px-4 py-3"></textarea>
+        <button class="w-full rounded-xl bg-amber-400 px-4 py-3 font-bold text-stone-950">Submit review</button>
+      </form>
+
+      <div id="review-list" class="space-y-3"></div>
+    </div>
+  </section>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
